@@ -13,6 +13,3 @@ Ainda na plataforma Jira é possível obter um gráfico cronológico de atividad
 Houve a divisão do _software_ em três sprints_, sendo: o primeiro (_sprint_ 1) abordou etapas iniciais do projeto, como criação de diretórios e escritas de histórias no _backlog_; no segundo (_sprint 2_) houve o desenvolvimento inicial do _software_, como a modelagem do banco de dados; por fim, o terceiro _sprint_ (_sprint 3_) importou-se com a implementação do sistema em questão.
 
 Os prazos estabelecidos pela disciplina não foram seguidos, havendo transbordo em todos os _sprints_, inclusive a não conclusão do último.  
-
-Abaixo (figura 3) é possível observar um protótipo do _software_, referenciando o que deveria ter sido feito, entretanto, o _front_ e _back-end_ do projeto não foram concluídos.
-
