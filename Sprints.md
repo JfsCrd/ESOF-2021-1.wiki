@@ -1,4 +1,4 @@
-Como mencionado na Seção [Gestão do Software](https://github.com/JfsCrd/ESOF-2021-1/wiki/Gest%C3%A3o-do-Projeto), o desenvolvimento se deu em três fases, destas, cada uma com suas sub-tarefas. Sendo elas:
+Como mencionado na página [Gestão do Software](https://github.com/JfsCrd/ESOF-2021-1/wiki/Gest%C3%A3o-do-Projeto), o desenvolvimento se deu em três fases, destas, cada uma com suas sub-tarefas. Sendo elas:
 
 **Sprint 1**
 <br>_Tarefa_: Ajustes Iniciais do Projeto
